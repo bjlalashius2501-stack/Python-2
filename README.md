@@ -7,3 +7,6 @@ Assignment List (In order of submission):
 
 > Classes & Numerology
 
+> Classes & Numerology with Inheritance
+
+> GUI Adaptation (Extra Credit)
