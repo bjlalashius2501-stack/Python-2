@@ -9,4 +9,6 @@ Assignment List (In order of submission):
 
 > Classes & Numerology with Inheritance
 
+> SQL Database Interaction via SQLite3
+
 > GUI Adaptation (Extra Credit)
